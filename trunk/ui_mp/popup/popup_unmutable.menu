@@ -1,0 +1,26 @@
+{
+	menuDef
+	{
+		name "popup_unmutable"
+		rect 0 0 640 480
+		style 1
+		focusColor 1 1 1 1
+		foreColor 1 1 1 1
+		popup 1
+		onESC
+		{
+			close "popup_unmutable";
+		}
+		itemDef
+		{
+			rect 320 254 0 0
+			foreColor 0.4823 0.4823 0.4823 1
+			decoration 
+			textAlign 1
+			textScale 0.4583
+			textFont 1
+			text "@MENU_DOWNLOADING"
+			visible 1
+		}
+	}
+}

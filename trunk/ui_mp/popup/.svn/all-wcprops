@@ -1,0 +1,443 @@
+K 25
+svn:wc:ra_dav:version-url
+V 35
+/svn/!svn/ver/111/trunk/ui_mp/popup
+END
+popup_cac_machinepistols_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_machinepistols_secondary.menu
+END
+popup_cac_handgun_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_handgun_secondary.menu
+END
+reset_password_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/111/trunk/ui_mp/popup/reset_password_popup.menu
+END
+popup_summary_splitscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_summary_splitscreen.menu
+END
+popup_leavegameandparty_ranked.menu
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_leavegameandparty_ranked.menu
+END
+popup_secondary_attachments.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_secondary_attachments.menu
+END
+popup_welcometocas.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_welcometocas.menu
+END
+popup_connecting.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_connecting.menu
+END
+popup_cac_perk3.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_perk3.menu
+END
+menu_cas_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/111/trunk/ui_mp/popup/menu_cas_popup.menu
+END
+callsign_popup_preview.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popup/callsign_popup_preview.menu
+END
+popup_cac_smg_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_smg_primary.menu
+END
+popup_cac_weapon_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_weapon_primary.menu
+END
+popup_challenge_weapon_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_weapon_secondary.menu
+END
+popup_cac_rocket_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_rocket_secondary.menu
+END
+popup_challenge_sniper_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_sniper_primary.menu
+END
+popup_challenge_launcher_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_launcher_secondary.menu
+END
+menu_playercard_title_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/menu_playercard_title_popup.menu
+END
+player_popup_party.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popup/player_popup_party.menu
+END
+popup_primary_attachments.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_primary_attachments.menu
+END
+popup_gettinglb.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_gettinglb.menu
+END
+reset_password_confirm_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/111/trunk/ui_mp/popup/reset_password_confirm_popup.menu
+END
+popup_statswarning.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_statswarning.menu
+END
+cac_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/111/trunk/ui_mp/popup/cac_popup.menu
+END
+cac_popup_preview.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/111/trunk/ui_mp/popup/cac_popup_preview.menu
+END
+menu_challenge_detail_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/menu_challenge_detail_popup.menu
+END
+popup_cac_extra.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_extra.menu
+END
+popup_friends.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_friends.menu
+END
+change_email_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popup/change_email_popup.menu
+END
+popup_secondary_attachments_bling.menu
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_secondary_attachments_bling.menu
+END
+popup_challenge_shotgun_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_shotgun_secondary.menu
+END
+popup_endgame.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_endgame.menu
+END
+popup_reconnectingtoparty.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_reconnectingtoparty.menu
+END
+popup_tokensavailable.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_tokensavailable.menu
+END
+popup_cac_deathstreak.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_deathstreak.menu
+END
+popup_cac_weapon_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_weapon_secondary.menu
+END
+popup_cac_sniper_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_sniper_primary.menu
+END
+popup_findgame.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_findgame.menu
+END
+popup_acceptinginvite.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_acceptinginvite.menu
+END
+popup_cac_equipment.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_equipment.menu
+END
+popup_challenge_assault_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_assault_primary.menu
+END
+popup_joinpassword.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_joinpassword.menu
+END
+popup_challenge_lmg_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_lmg_primary.menu
+END
+popup_cac_perk1.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_perk1.menu
+END
+popup_primary_attachments_bling.menu
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_primary_attachments_bling.menu
+END
+popup_challenge_machinepistols_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_machinepistols_secondary.menu
+END
+popup_cac_secondary_camo.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_secondary_camo.menu
+END
+popup_summary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_summary.menu
+END
+popup_challenge_handgun_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_handgun_secondary.menu
+END
+popup_cac_bling.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_bling.menu
+END
+player_popup_privatematch.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popup/player_popup_privatematch.menu
+END
+popup_cac_shotgun_secondary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_shotgun_secondary.menu
+END
+popup_ready.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_ready.menu
+END
+change_password_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/change_password_popup.menu
+END
+popup_needstreaks.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_needstreaks.menu
+END
+popup_leavegame_ranked.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_leavegame_ranked.menu
+END
+player_popup_publiclobby.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popup/player_popup_publiclobby.menu
+END
+menu_playercard_icon_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popup/menu_playercard_icon_popup.menu
+END
+popup_endgame_ranked.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_endgame_ranked.menu
+END
+popup_cac_assault_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_assault_primary.menu
+END
+popup_leavegame.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_leavegame.menu
+END
+popup_cac_lmg_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_lmg_primary.menu
+END
+popup_cac_primary_camo.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_primary_camo.menu
+END
+popup_leavegameandparty.menu
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_leavegameandparty.menu
+END
+popup_cac_perk2.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_cac_perk2.menu
+END
+popup_serverpassword.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_serverpassword.menu
+END
+popup_gamesetup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_gamesetup.menu
+END
+popup_gettingdata.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_gettingdata.menu
+END
+popup_challenge_smg_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_smg_primary.menu
+END
+popup_unmutable.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_unmutable.menu
+END
+player_popup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/111/trunk/ui_mp/popup/player_popup.menu
+END
+popup_playername.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_playername.menu
+END
+popup_challenge_weapon_primary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/111/trunk/ui_mp/popup/popup_challenge_weapon_primary.menu
+END

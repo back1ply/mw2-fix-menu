@@ -1,0 +1,161 @@
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/svn/!svn/ver/111/trunk/ui_mp/scriptmenus
+END
+changeclass_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/changeclass_marines.menu
+END
+splash.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/splash.menu
+END
+perk_hide.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/perk_hide.menu
+END
+defcon.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/defcon.menu
+END
+endgameupdate.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/endgameupdate.menu
+END
+class.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/class.menu
+END
+killstreak.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/killstreak.menu
+END
+onemanarmy.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/onemanarmy.menu
+END
+ac130timer.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/ac130timer.menu
+END
+ingame_migration.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/ingame_migration.menu
+END
+team_marinesopfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/team_marinesopfor.menu
+END
+class_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/class_opfor.menu
+END
+dirt_effect_right.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/dirt_effect_right.menu
+END
+changeclass.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/changeclass.menu
+END
+killedby_card_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/killedby_card_display.menu
+END
+dirt_effect_center.menu
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/dirt_effect_center.menu
+END
+initteam_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/initteam_opfor.menu
+END
+youkilled_card_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/youkilled_card_display.menu
+END
+changeclass_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/changeclass_opfor.menu
+END
+killedby_card_hide.menu
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/killedby_card_hide.menu
+END
+challenge.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/challenge.menu
+END
+scoreboard.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/scoreboard.menu
+END
+class_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/class_marines.menu
+END
+perk_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/perk_display.menu
+END
+dirt_effect_left.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/dirt_effect_left.menu
+END
+initteam_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/51/trunk/ui_mp/scriptmenus/initteam_marines.menu
+END

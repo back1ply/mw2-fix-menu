@@ -1,0 +1,22 @@
+{
+	menuDef
+	{
+		name "popup_ready"
+		rect 0 0 640 480
+		style 1
+		border 1
+		focusColor 1 1 1 1
+		foreColor 1 1 1 1
+		popup
+		onOpen
+		{
+			exec "xpartyready";
+		}
+		onESC
+		{
+			play "mouse_click";
+			exec "xpartyready";
+			close "popup_ready";
+		}
+	}
+}

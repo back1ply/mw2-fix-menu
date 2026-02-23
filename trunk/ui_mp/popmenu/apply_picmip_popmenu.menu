@@ -1,0 +1,18 @@
+{
+	menuDef
+	{
+		name "apply_picmip_popmenu"
+		rect 0 0 640 480
+		foreColor 1 1 1 1
+		focusColor 1 1 1 1		
+		onOpen
+		{
+			execNow "setFromDvar r_picmip ui_r_picmip";
+			execNow "setFromDvar r_picmip_bump ui_r_picmip_bump";
+			execNow "setFromDvar r_picmip_spec ui_r_picmip_spec";
+			execNow "setFromDvar r_picmip_manual ui_r_picmip_manual";
+			exec "wait; r_applyPicmip";
+			close "apply_picmip_popmenu";
+		}
+	}
+}

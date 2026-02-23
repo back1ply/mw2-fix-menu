@@ -1,0 +1,42 @@
+{
+	menuDef
+	{
+		name "main_options"
+		rect 0 0 640 480
+		focusColor 1 1 1 1
+		foreColor 1 1 1 1
+		blurWorld 7
+		onOpen
+		{
+			setLocalVarBool "ui_showApply" ( 0 );
+			setLocalVarBool "ui_hideBack" ( 1 );
+			setitemcolor fadebox "backcolor" 0 0 0 1;
+			fadeout "fadebox";
+			setDvar "g_reloading" 0;
+			ExecNow "profile_menuDvarsSetup; resetViewport";
+		}
+		onClose
+		{
+			setLocalVarBool "ui_hideBack" ( 0 );
+		}
+		onESC
+		{
+			close "self";
+			if ( localvarbool( "ui_showApply" ) || localvarbool( "ui_showAudioApply" )  )
+			{
+				if ( !menuisopen( "pc_options_advanced_video" ) && !menuisopen( "pc_options_video" ) && !menuisopen( "pc_options_Audio" ) && !menuisopen( "pc_options_controls" ) && !menuisopen( "pc_options_voice" )  )
+				{
+					open "all_restart_popmenu";
+				}
+			}
+			ExecNow "profile_menuDvarsFinish; updateGamerProfile; resetViewport";
+		}
+		
+		#define BG_LAYER_1
+		#include "ui_mp/options_bg.inc"
+		
+		#include "ui_mp/leftside_options.inc"
+		CHOICE_MENU_TITLE ( "@MENU_OPTIONS_CAPS" )
+		CHOICE_BACK_VIS( "@PLATFORM_BACK_CAPS", escape "self";, when ( "@PLATFORM_BACK_CAPS" == "@PLATFORM_BACK_CAPS" ) )	
+	}
+}	

@@ -1,0 +1,215 @@
+K 25
+svn:wc:ra_dav:version-url
+V 33
+/svn/!svn/ver/111/trunk/ui_mp/hud
+END
+targetmap_fullscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/110/trunk/ui_mp/hud/targetmap_fullscreen.menu
+END
+perks_info_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/51/trunk/ui_mp/hud/perks_info_hd.menu
+END
+dirt_effect_center.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/hud/dirt_effect_center.menu
+END
+youkilled_card_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/111/trunk/ui_mp/hud/youkilled_card_display.menu
+END
+killedby_card_hide.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/hud/killedby_card_hide.menu
+END
+challenge.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/111/trunk/ui_mp/hud/challenge.menu
+END
+ac130_hud_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/51/trunk/ui_mp/hud/ac130_hud_hd.menu
+END
+playercard_youkilled_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/51/trunk/ui_mp/hud/playercard_youkilled_hd.menu
+END
+dpad_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/51/trunk/ui_mp/hud/dpad_hd.menu
+END
+playercard_spectator_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/51/trunk/ui_mp/hud/playercard_spectator_hd.menu
+END
+perk_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/111/trunk/ui_mp/hud/perk_display.menu
+END
+xpbar_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/110/trunk/ui_mp/hud/xpbar_hd.menu
+END
+weaponbar_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/110/trunk/ui_mp/hud/weaponbar_hd.menu
+END
+perk_hide.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/111/trunk/ui_mp/hud/perk_hide.menu
+END
+hold_breath_hint.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/111/trunk/ui_mp/hud/hold_breath_hint.menu
+END
+youarehost.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/111/trunk/ui_mp/hud/youarehost.menu
+END
+perk_challenge.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/111/trunk/ui_mp/hud/perk_challenge.menu
+END
+killstreak.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/111/trunk/ui_mp/hud/killstreak.menu
+END
+ac130timer.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/111/trunk/ui_mp/hud/ac130timer.menu
+END
+dirt_effect_right.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/hud/dirt_effect_right.menu
+END
+scorebar_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/110/trunk/ui_mp/hud/scorebar_hd.menu
+END
+minimap_fullscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/51/trunk/ui_mp/hud/minimap_fullscreen.menu
+END
+killedby_card_display.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/111/trunk/ui_mp/hud/killedby_card_display.menu
+END
+killstreak_pickup.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/hud/killstreak_pickup.menu
+END
+playercard_killedby_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/51/trunk/ui_mp/hud/playercard_killedby_hd.menu
+END
+safearea_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/51/trunk/ui_mp/hud/safearea_hd.menu
+END
+killstreak_hint.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/111/trunk/ui_mp/hud/killstreak_hint.menu
+END
+remote_chopper_overlay_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/51/trunk/ui_mp/hud/remote_chopper_overlay_hd.menu
+END
+dirt_effect_left.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/111/trunk/ui_mp/hud/dirt_effect_left.menu
+END
+splash.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/111/trunk/ui_mp/hud/splash.menu
+END
+defcon.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/111/trunk/ui_mp/hud/defcon.menu
+END
+killcam_fullscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/110/trunk/ui_mp/hud/killcam_fullscreen.menu
+END
+missilecam_hud_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/51/trunk/ui_mp/hud/missilecam_hud_hd.menu
+END
+hud_fullscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/110/trunk/ui_mp/hud/hud_fullscreen.menu
+END
+javelin_overlay_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/110/trunk/ui_mp/hud/javelin_overlay_hd.menu
+END

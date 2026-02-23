@@ -1,0 +1,215 @@
+K 25
+svn:wc:ra_dav:version-url
+V 37
+/svn/!svn/ver/111/trunk/ui_mp/popmenu
+END
+error_popmenu_submenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/error_popmenu_submenu.menu
+END
+profile_create_too_many_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_create_too_many_popmenu.menu
+END
+snd_restart_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/snd_restart_popmenu.menu
+END
+error_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/error_popmenu.menu
+END
+iwnet_connecting_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_connecting_popmenu.menu
+END
+profile_exists_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_exists_popmenu.menu
+END
+del_fav_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/del_fav_popmenu.menu
+END
+mp_vid_restart_popmenu_listen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/mp_vid_restart_popmenu_listen.menu
+END
+iwnet_creating_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_creating_popmenu.menu
+END
+password_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/password_popmenu.menu
+END
+vid_restart_popmenu_dead.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/vid_restart_popmenu_dead.menu
+END
+createfavorite_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/createfavorite_popmenu.menu
+END
+iwnet_create_fail_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_create_fail_popmenu.menu
+END
+sp_vid_restart_popmenu_listen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/sp_vid_restart_popmenu_listen.menu
+END
+iwnet_create_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_create_popmenu.menu
+END
+profile_delete_fail_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_delete_fail_popmenu.menu
+END
+profile_create_fail_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_create_fail_popmenu.menu
+END
+iwnet_login_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_login_popmenu.menu
+END
+single_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/single_popmenu.menu
+END
+joinpb_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/joinpb_popmenu.menu
+END
+quit_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/quit_popmenu.menu
+END
+profile_create_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_create_popmenu.menu
+END
+filter_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/filter_popmenu.menu
+END
+apply_picmip_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/apply_picmip_popmenu.menu
+END
+vid_restart_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/vid_restart_popmenu.menu
+END
+iwnet_mustlogin_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_mustlogin_popmenu.menu
+END
+language_restart_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/language_restart_popmenu.menu
+END
+iwnet_status_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/iwnet_status_popmenu.menu
+END
+profile_must_create_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_must_create_popmenu.menu
+END
+error_popmenu_party.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/error_popmenu_party.menu
+END
+all_restart_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/all_restart_popmenu.menu
+END
+startpb_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/startpb_popmenu.menu
+END
+fav_message_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/fav_message_popmenu.menu
+END
+serverinfo_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/serverinfo_popmenu.menu
+END
+profile_del_sure_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/111/trunk/ui_mp/popmenu/profile_del_sure_popmenu.menu
+END

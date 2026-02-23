@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 26
+/svn/!svn/ver/108/trunk/ui
+END
+choices_setup_common.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/61/trunk/ui/choices_setup_common.menu
+END
+menudef.h
+K 25
+svn:wc:ra_dav:version-url
+V 35
+/svn/!svn/ver/96/trunk/ui/menudef.h
+END
+safearea.menu
+K 25
+svn:wc:ra_dav:version-url
+V 39
+/svn/!svn/ver/61/trunk/ui/safearea.menu
+END
+choices_setup_popmenu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/61/trunk/ui/choices_setup_popmenu.menu
+END
+menudefinition.h
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/61/trunk/ui/menudefinition.h
+END

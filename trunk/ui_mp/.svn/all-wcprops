@@ -1,0 +1,923 @@
+K 25
+svn:wc:ra_dav:version-url
+V 29
+/svn/!svn/ver/111/trunk/ui_mp
+END
+gear_selection.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/87/trunk/ui_mp/gear_selection.menu
+END
+menu_systemlink.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/55/trunk/ui_mp/menu_systemlink.menu
+END
+page_summary.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/94/trunk/ui_mp/page_summary.menu
+END
+sidepanels.inc
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/107/trunk/ui_mp/sidepanels.inc
+END
+quickcommands.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/69/trunk/ui_mp/quickcommands.menu
+END
+ingamecontrols_sensitivity.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/87/trunk/ui_mp/ingamecontrols_sensitivity.menu
+END
+missilecam_hud_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/93/trunk/ui_mp/missilecam_hud_hd.menu
+END
+options_graphics_defaults.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/87/trunk/ui_mp/options_graphics_defaults.menu
+END
+pc_options_video.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_video.menu
+END
+settings_bonus_map.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/67/trunk/ui_mp/settings_bonus_map.menu
+END
+options_multi.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/65/trunk/ui_mp/options_multi.menu
+END
+settings_quick_war.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_war.menu
+END
+uiscript_startserver.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/90/trunk/ui_mp/uiscript_startserver.menu
+END
+changeclass.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/89/trunk/ui_mp/changeclass.menu
+END
+controls_multi.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/106/trunk/ui_mp/controls_multi.menu
+END
+victory_none.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/87/trunk/ui_mp/victory_none.menu
+END
+settings_quick_koth.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_koth.menu
+END
+playercard_youkilled_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/60/trunk/ui_mp/playercard_youkilled_hd.menu
+END
+quickstatements.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/69/trunk/ui_mp/quickstatements.menu
+END
+page_highlights.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/94/trunk/ui_mp/page_highlights.menu
+END
+streak_set3.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/87/trunk/ui_mp/streak_set3.menu
+END
+pc_options_advanced_video.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_advanced_video.menu
+END
+popupstyle.inc
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/60/trunk/ui_mp/popupstyle.inc
+END
+changeclass_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/87/trunk/ui_mp/changeclass_marines.menu
+END
+connectB.menu
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/80/trunk/ui_mp/connectB.menu
+END
+options_graphics_texture.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/65/trunk/ui_mp/options_graphics_texture.menu
+END
+settings_map.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/64/trunk/ui_mp/settings_map.menu
+END
+pc_options_actions.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_actions.menu
+END
+menu_leaderboard_accuracy.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/87/trunk/ui_mp/menu_leaderboard_accuracy.menu
+END
+teamicon.inc
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/svn/!svn/ver/60/trunk/ui_mp/teamicon.inc
+END
+page_unlocks_features.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/94/trunk/ui_mp/page_unlocks_features.menu
+END
+ingame_options.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/90/trunk/ui_mp/ingame_options.menu
+END
+votemap.menu
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/svn/!svn/ver/90/trunk/ui_mp/votemap.menu
+END
+ingame_bg.inc
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/60/trunk/ui_mp/ingame_bg.inc
+END
+quickresponses.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/69/trunk/ui_mp/quickresponses.menu
+END
+options_voice.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/89/trunk/ui_mp/options_voice.menu
+END
+ingame_controls.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/87/trunk/ui_mp/ingame_controls.menu
+END
+main.menu
+K 25
+svn:wc:ra_dav:version-url
+V 38
+/svn/!svn/ver/99/trunk/ui_mp/main.menu
+END
+missilecam_hud.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/87/trunk/ui_mp/missilecam_hud.menu
+END
+onlineupdate.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/77/trunk/ui_mp/onlineupdate.menu
+END
+settings_quick_ctf.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_ctf.menu
+END
+connect.menu
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/svn/!svn/ver/87/trunk/ui_mp/connect.menu
+END
+menustyle.inc
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/60/trunk/ui_mp/menustyle.inc
+END
+bg.inc
+K 25
+svn:wc:ra_dav:version-url
+V 36
+/svn/!svn/ver/106/trunk/ui_mp/bg.inc
+END
+account_settings_menu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/87/trunk/ui_mp/account_settings_menu.menu
+END
+playercard_splash.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/60/trunk/ui_mp/playercard_splash.menu
+END
+page_highlights_splitscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/98/trunk/ui_mp/page_highlights_splitscreen.menu
+END
+endgameupdate.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/87/trunk/ui_mp/endgameupdate.menu
+END
+settings_quick_dd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_dd.menu
+END
+prestige_reset2.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/87/trunk/ui_mp/prestige_reset2.menu
+END
+main_controls.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/66/trunk/ui_mp/main_controls.menu
+END
+ingame_migration.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/87/trunk/ui_mp/ingame_migration.menu
+END
+navcontrols.inc
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/105/trunk/ui_mp/navcontrols.inc
+END
+common_macro.inc
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/60/trunk/ui_mp/common_macro.inc
+END
+playercard_killedby_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/105/trunk/ui_mp/playercard_killedby_hd.menu
+END
+cdkey_menu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/87/trunk/ui_mp/cdkey_menu.menu
+END
+choices_setup_teams.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/106/trunk/ui_mp/choices_setup_teams.menu
+END
+promotion.menu
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/90/trunk/ui_mp/promotion.menu
+END
+mods_menu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/106/trunk/ui_mp/mods_menu.menu
+END
+settings_quick_oneflag.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/101/trunk/ui_mp/settings_quick_oneflag.menu
+END
+muteplayer.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/60/trunk/ui_mp/muteplayer.menu
+END
+page_scoreboard_splitscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/98/trunk/ui_mp/page_scoreboard_splitscreen.menu
+END
+settings_quick_gtnw.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_gtnw.menu
+END
+reset_gamesettings.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/87/trunk/ui_mp/reset_gamesettings.menu
+END
+pc_options_audio.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_audio.menu
+END
+menu_leaderboard_experience.menu
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/87/trunk/ui_mp/menu_leaderboard_experience.menu
+END
+pc_options_controls.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_controls.menu
+END
+acceptinvite_warning.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/87/trunk/ui_mp/acceptinvite_warning.menu
+END
+victory_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/87/trunk/ui_mp/victory_opfor.menu
+END
+pc_join_unranked.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/60/trunk/ui_mp/pc_join_unranked.menu
+END
+bg_options.inc
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/106/trunk/ui_mp/bg_options.inc
+END
+options_graphics.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/65/trunk/ui_mp/options_graphics.menu
+END
+menu_xboxlive_lobbyended.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/39/trunk/ui_mp/menu_xboxlive_lobbyended.menu
+END
+quickmessage.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/69/trunk/ui_mp/quickmessage.menu
+END
+settings_quick_sab.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_sab.menu
+END
+streak_set2.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/87/trunk/ui_mp/streak_set2.menu
+END
+pc_rename.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/102/trunk/ui_mp/pc_rename.menu
+END
+pregame_loaderror.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/87/trunk/ui_mp/pregame_loaderror.menu
+END
+menu_expressions.h
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/103/trunk/ui_mp/menu_expressions.h
+END
+settings_gametype.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/67/trunk/ui_mp/settings_gametype.menu
+END
+map_info.inc
+K 25
+svn:wc:ra_dav:version-url
+V 41
+/svn/!svn/ver/63/trunk/ui_mp/map_info.inc
+END
+menu_art.h
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/106/trunk/ui_mp/menu_art.h
+END
+menu_popmenu_art_.h
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/107/trunk/ui_mp/menu_popmenu_art_.h
+END
+menu_popmenu_art.h
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/106/trunk/ui_mp/menu_popmenu_art.h
+END
+menu_systemlink_join.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/55/trunk/ui_mp/menu_systemlink_join.menu
+END
+options_bg.inc
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/107/trunk/ui_mp/options_bg.inc
+END
+default_menu.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/98/trunk/ui_mp/default_menu.menu
+END
+playerunmutable.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/42/trunk/ui_mp/playerunmutable.menu
+END
+menu_artdef.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/106/trunk/ui_mp/menu_artdef.h
+END
+player_profile.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/87/trunk/ui_mp/player_profile.menu
+END
+skipmapconfirmation.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/73/trunk/ui_mp/skipmapconfirmation.menu
+END
+menu_xboxlive_teams.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/89/trunk/ui_mp/menu_xboxlive_teams.menu
+END
+settings_quick_sd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_sd.menu
+END
+playercard_spectator_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/60/trunk/ui_mp/playercard_spectator_hd.menu
+END
+menu_leaderboard_kills.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/87/trunk/ui_mp/menu_leaderboard_kills.menu
+END
+gear_legs.menu
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/87/trunk/ui_mp/gear_legs.menu
+END
+menu_leaderboard_wins.menu
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/87/trunk/ui_mp/menu_leaderboard_wins.menu
+END
+game_info.inc
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/67/trunk/ui_mp/game_info.inc
+END
+game_settings_right.inc
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/100/trunk/ui_mp/game_settings_right.inc
+END
+uiscript_startsingleplayer.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/90/trunk/ui_mp/uiscript_startsingleplayer.menu
+END
+gear_head.menu
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/87/trunk/ui_mp/gear_head.menu
+END
+pc_options_voice.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_voice.menu
+END
+page_summary_splitscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/98/trunk/ui_mp/page_summary_splitscreen.menu
+END
+team_marinesopfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/106/trunk/ui_mp/team_marinesopfor.menu
+END
+page_unlocks_perks.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/94/trunk/ui_mp/page_unlocks_perks.menu
+END
+initteam_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/90/trunk/ui_mp/initteam_opfor.menu
+END
+page_scoreboard.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/94/trunk/ui_mp/page_scoreboard.menu
+END
+changeclass_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/87/trunk/ui_mp/changeclass_opfor.menu
+END
+playerdataread.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/89/trunk/ui_mp/playerdataread.menu
+END
+menu_records.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/89/trunk/ui_mp/menu_records.menu
+END
+pregame_loaderror_mp.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/87/trunk/ui_mp/pregame_loaderror_mp.menu
+END
+tactical_map.inc
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/60/trunk/ui_mp/tactical_map.inc
+END
+remote_chopper_overlay_hd.menu
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/91/trunk/ui_mp/remote_chopper_overlay_hd.menu
+END
+leftside_controls.inc
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/107/trunk/ui_mp/leftside_controls.inc
+END
+streak_set4.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/87/trunk/ui_mp/streak_set4.menu
+END
+cac_not_unlocked.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/87/trunk/ui_mp/cac_not_unlocked.menu
+END
+playercard.inc
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/60/trunk/ui_mp/playercard.inc
+END
+settings_quick_dom.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_dom.menu
+END
+main_options.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/106/trunk/ui_mp/main_options.menu
+END
+pc_options_look.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_look.menu
+END
+iwnet_account.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/87/trunk/ui_mp/iwnet_account.menu
+END
+class.menu
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/106/trunk/ui_mp/class.menu
+END
+menu_xboxlive_privatelobby.menu
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/55/trunk/ui_mp/menu_xboxlive_privatelobby.menu
+END
+readingsavedevice.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/87/trunk/ui_mp/readingsavedevice.menu
+END
+game_settings_left.inc
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/100/trunk/ui_mp/game_settings_left.inc
+END
+menu_challenge_details.menu
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/89/trunk/ui_mp/menu_challenge_details.menu
+END
+minimap_fullscreen.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/87/trunk/ui_mp/minimap_fullscreen.menu
+END
+victory_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/87/trunk/ui_mp/victory_marines.menu
+END
+leftside_options.inc
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/107/trunk/ui_mp/leftside_options.inc
+END
+options_control_defaults.menu
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/87/trunk/ui_mp/options_control_defaults.menu
+END
+auconfirm.menu
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/87/trunk/ui_mp/auconfirm.menu
+END
+scoreboard.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/87/trunk/ui_mp/scoreboard.menu
+END
+class_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/87/trunk/ui_mp/class_marines.menu
+END
+menu_xboxlive.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/55/trunk/ui_mp/menu_xboxlive.menu
+END
+streak_set1.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/85/trunk/ui_mp/streak_set1.menu
+END
+save_corrupted.menu
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/87/trunk/ui_mp/save_corrupted.menu
+END
+pc_options_movement.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/106/trunk/ui_mp/pc_options_movement.menu
+END
+main_text.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/106/trunk/ui_mp/main_text.menu
+END
+initteam_marines.menu
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/90/trunk/ui_mp/initteam_marines.menu
+END
+createserver.menu
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/76/trunk/ui_mp/createserver.menu
+END
+uiscript_refreshservers.menu
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/90/trunk/ui_mp/uiscript_refreshservers.menu
+END
+game_settings.inc
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/106/trunk/ui_mp/game_settings.inc
+END
+page_progress.menu
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/94/trunk/ui_mp/page_progress.menu
+END
+gear_chest.menu
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/87/trunk/ui_mp/gear_chest.menu
+END
+playercard_killedby.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/87/trunk/ui_mp/playercard_killedby.menu
+END
+page_unlocks_weapons.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/94/trunk/ui_mp/page_unlocks_weapons.menu
+END
+playercard_youkilled.menu
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/87/trunk/ui_mp/playercard_youkilled.menu
+END
+prestige_reset3.menu
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/87/trunk/ui_mp/prestige_reset3.menu
+END
+settings_quick_vip.menu
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_vip.menu
+END
+class_opfor.menu
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/87/trunk/ui_mp/class_opfor.menu
+END
+menu_xboxlive_lobby.menu
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/55/trunk/ui_mp/menu_xboxlive_lobby.menu
+END
+pc_settings_art.h
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/107/trunk/ui_mp/pc_settings_art.h
+END
+settings_quick_dm.menu
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/99/trunk/ui_mp/settings_quick_dm.menu
+END
